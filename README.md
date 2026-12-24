@@ -6,6 +6,8 @@
 
 **🌐 Try it in your browser, no install: https://sebin-gg.github.io/slowlang/**
 
+**600+ installs in its first month** — 445 on npm, 184 on PyPI.
+
 More work by the same author: [sebin-gg.vercel.app](https://sebin-gg.vercel.app).
 
 Read the story behind it: [I built a programming language that punishes you for typing too fast](https://sebin-gg.vercel.app/blog/slowlang-a-language-that-punishes-fast-typing).
@@ -14,7 +16,7 @@ A **sarcastic programming language** and IDE that throws errors if you type too 
 Complete with a screaming ASCII turtle, poetic output, and a sassy, minimalistic Python IDE.  
 Why rush, when your code can feel... meaningful?
 
-🏆 **Winner — TinkerHub Useless Projects 2.0 hackathon**, built by CS students at College of Engineering Chengannur, Kerala, India.
+**Top 22 of 1,721 submissions — TinkerHub Useless Projects 2.0 hackathon**, built by CS students at College of Engineering Chengannur, Kerala, India.
 
 ---
 
