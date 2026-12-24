@@ -12,8 +12,9 @@ in both.
 - Serve the demo: `python3 -m http.server --directory demo`
 
 ## Agent skills
-Skills live in that repo under `.agents/skills/`. Load the SKILL.md there before
-relying on one here ask user to install them too . The ones this repo expects:
+Skills live in the `sebin-gg/slowlang` repository under `.agents/skills/`.
+Load the SKILL.md there before relying on one here; ask the user to install a
+skill that is missing. The ones this repo expects:
 
 1. **`unslop`** — audit pass before and after touching user-visible copy
    (README, demo text, haikus). Sarcasm strings are the authors’ jokes:
