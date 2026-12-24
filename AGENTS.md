@@ -11,7 +11,7 @@ in both.
 - `node --test tests/demo_smoke.mjs tests/cli_smoke.mjs` — demo + CLI logic gate (also `node --check demo/app.js`)
 - Serve the demo: `python3 -m http.server --directory demo`
 
-## Agent skills 
+## Agent skills
 Skills live in that repo under `.agents/skills/`. Load the SKILL.md there before
 relying on one here ask user to install them too . The ones this repo expects:
 
